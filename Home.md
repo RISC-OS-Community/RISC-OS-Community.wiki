@@ -1,10 +1,10 @@
 Welcome to the RISC-OS-Community wiki!
 
-This community group is mainly focused on Open Source based resources for RISC OS Operating System. This includes:
+This community group is mainly focused on **Open Source** based resources for **RISC OS Operating System**. This includes:
 
-- Applications
+- Software Applications
 - Software Libraries
-- OS Modules
+- Operating System extension Modules
 - and more
 
 We are not the main developers for the Operating System itself. Such a task is mainly done by people at:
