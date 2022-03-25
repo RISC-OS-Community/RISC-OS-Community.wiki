@@ -16,7 +16,7 @@ We are not even associated with them, those are two non profit Ltd companies, we
 
 ### Why does this group exists?
 
-While there are companies who work on RISC OS Operating System following their own processes and standard, we thought there was a missing spot in the community: A modern tools based and collaborative structure to develop Open Source based ideas for hobby and in the free time.
+While there are companies who work on RISC OS Operating System following their own processes and standards, we thought there was a missing spot in the community: **A modern tools based and collaborative structure to develop Open Source based ideas for hobby and in the free time.**
 
 You could create your own repository on GitHub or GitLab (or even on your own server), but that would be hard to use for a collaborative environment, because of:
 
@@ -27,7 +27,7 @@ You could create your own repository on GitHub or GitLab (or even on your own se
 
 So, normally, personal repositories are more suitable for personal projects that someone wants to release as Open Source. With that said, it's still possible to use personal repositories for large scale Open Source projects if one is up to handle all the extra complexity that comes from collaborative environments.
 
-Here we are constantly working to ensure all the pieces needed for a positive and constructive collaborative environment are in place. So a developer with a technical idea can focus on the coding side more than on everything else required.
+Here we are constantly working to ensure all the pieces needed for a positive, constructive and collaborative environment are in place. So a developer with a technical idea can focus on the coding side more than on everything else required. We are also very much involved with the general Open Source community and initiative, so this is a group that also take part to more general Open Source events and initiatives.
 
 We also make sure that everything we build (or maintain) is always available for Free and with a congruent build system, so that, once you've learn how to build one repository, you can build them all. There is no commercial software here and nor there will ever be, however we do our best to ensure the licenses used by the code in this community to allow everyone to benefit from it.
 
