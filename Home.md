@@ -20,14 +20,18 @@ We are not asking you for anything and we are offering you (in the case you may 
 
 If you want more info on what we do here please check this page: [Introduction to this community](https://github.com/RISC-OS-Community/RISC-OS-Community#risc-os-community-on-github)
 
-## For Users of this repository
+## For Users 
 
 ### What are the minimal requirements to use software from this repository? 
 
 For the minimal requirements check this page: [Supported minimal Requirements](supported-minimal-requirements)
 
-## For Maintainers of this repository
+## For Maintainers 
 
 ### Automated Pull Requests
 
 This community supports automated pull requests for each and every repository we manage, more details here: [How Automated Pull Requests work](how-automated-pull-requests-work)
+
+### How to merge in the main branch
+
+We encourage software testing practices, so the main branch should be seen as a place to merge changes only after everything has been tested at the best of our capabilities. Therefore the normal branch to merge changes is develop. More info on how to handle this and more here: [Managing Develop and Main branches](managing-develop-and-main-branches)
