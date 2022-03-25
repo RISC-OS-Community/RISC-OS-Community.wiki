@@ -14,3 +14,5 @@ https://github.com/RISC-OS-Community/StandardRepoTemplate
 you should just merge them in your Develop branch of your maintained repository.
 
 Such automated pull requests happens every Friday of every week for all actively developed and maintained repositories.
+
+**Please remember** to delete the automated pull request branch after you've merged it into your develop branch.
