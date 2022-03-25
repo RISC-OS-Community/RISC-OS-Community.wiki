@@ -16,16 +16,16 @@ We encourage however the adoption of RISC OS 5 as a modern incarnation of the or
 
 Also, RISC OS 5 has been going through a lot more debugging and bug-fixing than previous releases of RISC OS, and so it results to be more stable and therefore is highly recommended for new users.
 
-** For Developers
+## For Users
 
-*** What if I own only a Raspberry Pi with RISC OS 5?
-
-That is not a problem at all, just please ensure the minimal specs for your code/repository here state on which system version and specs your software has been tested for.
-
-** For Users
-
-*** What if I wish to use a given tool/app/repository on an unsupported system?
+### What if I wish to use a given tool/app/repository on an unsupported system?
 
 All our software is provided as is, we only can help with the supported environments and, due the small size of this community, we may not be "the Flash" at responding to your request for help. So, while you are free to try and use the software wherever you want, please make sure to request for help only for the supported environments for each repository.
 
 In many cases, repositories offer a forum feature (called Discussions), you can post for your issues there when using the software in a non supported environment, as long as, such environment is running RISC OS operating system. There might be other users doing the same as you and they may have found a solution for your issue. The official Issues forms are only for the supported environments for each repository, thanks.
+
+## For Developers
+
+### What if I own only a Raspberry Pi with RISC OS 5?
+
+That is not a problem at all, just please ensure the minimal specs for your code/repository here state on which system version and specs your software has been tested for.
