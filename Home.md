@@ -22,6 +22,6 @@ If you want more info on what we do here please check this page: [Introduction t
 
 ### What are the minimal requirements to use software from this repository? 
 
-For the minimal requirements check this page: [Supported minimal Requirements]
+For the minimal requirements check this page: [Supported minimal Requirements](supported-minimal-requirements)
 
  
