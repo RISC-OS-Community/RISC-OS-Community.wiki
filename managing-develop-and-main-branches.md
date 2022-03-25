@@ -33,4 +33,4 @@ When a set of features have reached feature-completion state a cumulative pull r
 
 This will also trigger automation that will inform users of the imminent new RC release (this generally is done over email and social media resources for this community), so that, interested users, can get ready to start testing the imminent RC release.
 
-No more than a "tweet" or such per day are allowed (they will be blocked), so be careful and ensure to make your cumulative merge when actually ready for it.
+No more than a "tweet" or such per day are allowed (they will be blocked), so mind that you'll have only one informational automatic message per day and ensure to make your cumulative merge when actually ready for it.
