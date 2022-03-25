@@ -28,4 +28,9 @@ In many cases, repositories offer a forum feature (called Discussions), you can 
 
 ### What if I own only a Raspberry Pi with RISC OS 5?
 
-That is not a problem at all, just please ensure the minimal specs for your code/repository here state on which system version and specs your software has been tested for.
+That is not a problem at all, just please ensure the minimal specs for your code/repository are clearly stated on the README.md file of your repository and they report: 
+
+- Which OS release 
+- Which hardware specs 
+
+your software has been tested for.
